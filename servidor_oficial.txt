@@ -1,0 +1,2 @@
+# Endereco do servidor oficial do M.A.H.O. (host:porta). O jogo le a primeira linha sem "#".
+lotion-illnesses.tun.ply.gg:63427
